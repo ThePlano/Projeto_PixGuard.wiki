@@ -4,4 +4,4 @@
 
 | **IC**          | **Versão**                          | **Data de Emissão** | **Autor**              | **Data de Revisão** | **Revisor**     | **Alterações**       |
 |-----------------|----------------------------------|---------------------|----------------------|---------------------|----------------|----------------------|
-| Diagrama de casos de Uso   |[3.0 - Diagrama de casos de Uso](#30-casos-de-uso)           | 21/02/2025         | Lucas Sombra <br> Nathalia Saori | 22/02/2025         | Lucas Sombra   | Emissão Inicial      |
+| Diagrama de casos de Uso   |[4.0 - Diagrama de casos de Uso](#30-casos-de-uso)           | 21/02/2025         | Lucas Sombra <br> Nathalia Saori | 22/02/2025         | Lucas Sombra   | Emissão Inicial      |
